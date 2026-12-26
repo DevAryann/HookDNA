@@ -187,7 +187,7 @@ Everything is in the folder `.hookdna` in your home folder. There is no HookDNA 
 
 <details><summary><b>Nothing happens when I open start.bat</b></summary>
 
-Most often Python is missing. Install it from python.org with **Add python.exe to PATH** ticked, and open `start.bat` again. If you opened it from inside the zip, extract the zip first.
+Most often Python is missing or its installation is broken. Install it from python.org with **Add python.exe to PATH** ticked, and open `start.bat` again. If you opened it from inside the zip, extract the zip first.
 </details>
 <details><summary><b>The page says HookDNA is not answering</b></summary>
 

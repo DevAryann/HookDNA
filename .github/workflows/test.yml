@@ -18,3 +18,6 @@ jobs:
       - run: python scripts/check_private.py
       - run: python -m unittest discover tests
       - run: pip install . && hookdna --help
+      - if: runner.os == 'Windows'
+        run: start.bat --help < nul | find "HookDNA"
+        shell: cmd
