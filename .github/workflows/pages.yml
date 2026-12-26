@@ -14,8 +14,8 @@ jobs:
       name: github-pages
       url: ${{ steps.go.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
       - run: mkdir site && python scripts/build_page.py site/index.html
