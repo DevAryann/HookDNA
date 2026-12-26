@@ -16,3 +16,6 @@ __pycache__/
 *.csv
 .venv/
 .plan-private.md
+
+*.spec
+dist/

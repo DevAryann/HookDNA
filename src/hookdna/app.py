@@ -43,7 +43,7 @@ def state() -> dict:
         }
     gb = brain.memory_gb()
     out.update(job=dict(job), keys={k: bool(store.secrets().get(k)) for k in store.KEYS},
-               device={"gb": gb, "model": brain.suggested(gb)}, claude=[sys.executable, str(Path(__file__).parent), "mcp"])
+               device={"gb": gb, "model": brain.suggested(gb)}, claude=[sys.executable, *([] if getattr(sys, "frozen", False) else [str(Path(__file__).parent)]), "mcp"])  # frozen: HookDNA.exe, which holds its own Python
     return out
 
 
@@ -275,7 +275,7 @@ def main() -> None:
         demo.build()
     server = serve(a.port)
     url = f"http://127.0.0.1:{server.server_port}/"
-    print(f"HookDNA is running at {url}\nYour data: {store.home()}\nPress Ctrl+C to stop.", flush=True)
+    print(f"HookDNA is running at {url}\nYour data: {store.home()}\nKeep this window open while you use HookDNA. Closing it stops the program.", flush=True)
     threading.Thread(target=timer, daemon=True).start()
     if not a.no_open:
         webbrowser.open(url)

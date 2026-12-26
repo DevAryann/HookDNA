@@ -7,7 +7,7 @@
 Free and open source, for faceless YouTube Shorts, Reels and TikTok channels.<br>
 Runs on your own computer. No account. Works without AI, or with Claude, Gemini or a small local model.
 
-**[▶ Try it in your browser](https://codewithnitish01.github.io/HookDNA/?demo)** · [Install](#install) · [See it work](#see-it-work) · [The team](#the-team) · [Channel packs](#12-channel-packs) · [Questions](#questions)
+**[▶ Try it in your browser](https://codewithnitish01.github.io/HookDNA/?demo)** · **[⬇ Download for Windows](https://github.com/codeWithNitish01/HookDNA/releases/latest/download/HookDNA.exe)** · [Install](#install) · [See it work](#see-it-work) · [The team](#the-team) · [Channel packs](#12-channel-packs) · [Questions](#questions)
 
 [![Tests](https://github.com/codeWithNitish01/HookDNA/actions/workflows/test.yml/badge.svg)](https://github.com/codeWithNitish01/HookDNA/actions/workflows/test.yml)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-ff5a3c)
@@ -94,11 +94,19 @@ A good mix: Gemini as researcher, because it can watch, and Claude as planner.
 
 ### Windows
 
-1. Install [Python](https://www.python.org/downloads/) 3.9 or newer. On its first screen, tick **Add python.exe to PATH**.
-2. [Download HookDNA](https://github.com/codeWithNitish01/HookDNA/archive/refs/heads/main.zip). Right-click the zip, choose **Extract All**.
-3. Open the folder and double-click **start.bat**. If Windows shows a blue warning, choose **More info**, then **Run anyway**: it appears for downloaded scripts that are not signed.
+**[⬇ Download HookDNA.exe](https://github.com/codeWithNitish01/HookDNA/releases/latest/download/HookDNA.exe)** (about 10 MB) and double-click it. That is all: no Python, no setup.
+
+The file is not signed, so Windows may show a blue warning the first time: choose **More info**, then **Run anyway**. If your browser stops the download, choose **Keep**. The file is [built by GitHub from this code](.github/workflows/windows.yml), so you can check what is in it.
 
 Your browser opens by itself. Keep the small black window open while you use HookDNA; closing it stops the program.
+
+<details>
+<summary><b>Or run it from the code, with Python</b></summary>
+
+1. Install [Python](https://www.python.org/downloads/) 3.9 or newer and tick **Add python.exe to PATH**.
+2. [Download the code](https://github.com/codeWithNitish01/HookDNA/archive/refs/heads/main.zip), right-click the zip and choose **Extract All**.
+3. Open the folder and double-click **start.bat**.
+</details>
 
 ### Mac and Linux
 
@@ -191,7 +199,7 @@ Most often Python is missing or its installation is broken. Install it from pyth
 </details>
 <details><summary><b>The page says HookDNA is not answering</b></summary>
 
-The black window was closed. Open `start.bat` (or `sh start.sh`) again and reload. Nothing is lost.
+The black window was closed. Open `HookDNA.exe` (or `sh start.sh`) again and reload. Nothing is lost.
 </details>
 <details><summary><b>Factors shows no result for a hook</b></summary>
 
@@ -203,11 +211,11 @@ Set the platform's website to English and export again, using the steps in **Con
 </details>
 <details><summary><b>How do I update?</b></summary>
 
-Download the new version and open it. Your data is kept outside the program's folder, so it is still there. With git: `git pull`.
+Download the new `HookDNA.exe` and use it instead of the old one. Your data is kept in another folder, so it is still there. With git: `git pull`.
 </details>
 <details><summary><b>How do I remove it?</b></summary>
 
-Delete the folder, and `.hookdna` in your home folder if you also want your data gone.
+Delete `HookDNA.exe` (or the folder with the code), and `.hookdna` in your home folder if you also want your data gone.
 </details>
 <details><summary><b>Does it make the video?</b></summary>
 

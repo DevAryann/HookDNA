@@ -1,0 +1,26 @@
+# Builds HookDNA.exe from this code, tries it, and adds it to the release when a version is tagged.
+name: windows app
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install pyinstaller==6.22.3
+      - run: pyinstaller --onefile --console --noupx --name HookDNA --icon scripts/icon.ico --paths src --add-data "src/hookdna/web;hookdna/web" --add-data "src/hookdna/packs;hookdna/packs" src/hookdna/__main__.py
+      - run: python scripts/check_exe.py dist/HookDNA.exe
+      - if: github.ref_type == 'tag'
+        run: |
+          gh release view $env:GITHUB_REF_NAME
+          if ($LASTEXITCODE -ne 0) { gh release create $env:GITHUB_REF_NAME --title "HookDNA $env:GITHUB_REF_NAME" --generate-notes }
+          gh release upload $env:GITHUB_REF_NAME dist/HookDNA.exe --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
