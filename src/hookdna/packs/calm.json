@@ -1,0 +1,109 @@
+{
+  "name": "Calm loops",
+  "for": "Relaxing visuals that repeat without a seam",
+  "niche": "Calm and satisfying loops",
+  "topics": [
+    "rain on glass",
+    "falling sand",
+    "slow waves",
+    "turning gears",
+    "folding paper"
+  ],
+  "seconds": 20,
+  "tone": "Quiet",
+  "factors": [
+    {
+      "name": "No visible cut in the loop",
+      "how": "The last frame leads into the first."
+    },
+    {
+      "name": "One change halfway",
+      "how": "Colour, speed or distance shifts once."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "{t}, one perfect loop",
+      "hook": "Already moving in frame one.",
+      "beats": [
+        "The motion",
+        "One small change",
+        "Back without a seam"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "{t}, closer every second",
+      "hook": "Start far away.",
+      "beats": [
+        "Far",
+        "Near",
+        "So close it turns into a pattern"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "{t} in one colour",
+      "hook": "The screen is a single colour.",
+      "beats": [
+        "One colour",
+        "A second one appears",
+        "One colour again"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "Breathe with {t}",
+      "hook": "It grows and shrinks like a breath.",
+      "beats": [
+        "In, 4 seconds",
+        "Out, 6 seconds",
+        "Again"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "The sound of {t}",
+      "hook": "Black screen, sound only.",
+      "beats": [
+        "Sound",
+        "The picture arrives",
+        "Sound and picture together"
+      ],
+      "uses": []
+    },
+    {
+      "title": "{t} at half speed",
+      "hook": "Full speed for one second, then slow.",
+      "beats": [
+        "Fast",
+        "Slow",
+        "Slower"
+      ],
+      "uses": [
+        1
+      ]
+    }
+  ],
+  "make": {
+    "look": "One subject, no text over it, smooth motion.",
+    "footage": "Film it yourself, or build it in Blender (free).",
+    "voice": "None.",
+    "sound": "Record real sound close up. This is half the video.",
+    "ending": "It has no ending. That is the point."
+  },
+  "check": [
+    "Each loop is new. Channels full of near-identical videos can lose the right to earn on YouTube.",
+    "Nothing flashes quickly."
+  ]
+}

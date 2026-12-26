@@ -1,0 +1,108 @@
+{
+  "name": "Space and big science",
+  "for": "Huge things made small enough to picture",
+  "niche": "Space and big science",
+  "topics": [
+    "the Moon",
+    "Mars",
+    "Jupiter",
+    "a black hole",
+    "the Sun"
+  ],
+  "seconds": 35,
+  "tone": "Full of wonder, exact with numbers",
+  "factors": [
+    {
+      "name": "Earth or a person for scale",
+      "how": "Always one thing the viewer can compare with."
+    },
+    {
+      "name": "A number that counts up on screen",
+      "how": "Distance, speed or time, running from the first frame."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "How far away is {t}?",
+      "hook": "The counter is already running.",
+      "beats": [
+        "A car journey there",
+        "The fastest probe",
+        "Light, in real time"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "One minute near {t}",
+      "hook": "A timer starts at 0:00.",
+      "beats": [
+        "Second 1",
+        "Second 20",
+        "Second 60"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "{t} next to Earth",
+      "hook": "Earth slides in and looks tiny or huge.",
+      "beats": [
+        "Earth alone",
+        "The other one arrives",
+        "How many would fit"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "What if {t} vanished tonight?",
+      "hook": "It blinks out in frame one.",
+      "beats": [
+        "The first second",
+        "The first day",
+        "The first year"
+      ],
+      "uses": []
+    },
+    {
+      "title": "The strangest thing about {t}",
+      "hook": "Say the strange part first.",
+      "beats": [
+        "The strange part",
+        "How we know",
+        "What is still open"
+      ],
+      "uses": []
+    },
+    {
+      "title": "Could you stand on {t}?",
+      "hook": "A foot comes down, and the picture freezes.",
+      "beats": [
+        "What is under your feet",
+        "How heavy you feel",
+        "How long you would last"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    }
+  ],
+  "make": {
+    "look": "Black ground, one bright body, thin white numbers. Slow camera.",
+    "footage": "NASA and ESA have free pictures and video. Read their rules and give credit.",
+    "voice": "Quiet. Let the size do the work.",
+    "sound": "Deep hum, a soft tick for the counter.",
+    "ending": "The counter resets to zero, and the first picture returns."
+  },
+  "check": [
+    "Numbers come from NASA, ESA or a textbook.",
+    "Pictures that are drawings are called drawings.",
+    "What scientists do not know yet is said openly."
+  ]
+}

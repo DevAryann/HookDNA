@@ -1,0 +1,108 @@
+{
+  "name": "This or that",
+  "for": "Two things side by side, one clear answer",
+  "niche": "Side-by-side comparisons",
+  "topics": [
+    "gold and silver",
+    "trains and planes",
+    "lions and tigers",
+    "tea and coffee",
+    "paper books and screens"
+  ],
+  "seconds": 28,
+  "tone": "Fast and fair",
+  "factors": [
+    {
+      "name": "Both sides on screen in frame one",
+      "how": "No intro. The two things fill half the screen each."
+    },
+    {
+      "name": "A score that keeps changing",
+      "how": "Let the lead swap at least once."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "{t}: which one wins?",
+      "hook": "Both sides on screen, score 0 to 0.",
+      "beats": [
+        "Round 1, the obvious one",
+        "Round 2, the lead swaps",
+        "Round 3 decides"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "{t}: one number decides",
+      "hook": "Hide the number behind a card.",
+      "beats": [
+        "What people expect",
+        "The number, one side first",
+        "The gap, drawn to size"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "{t}: same money, what do you get?",
+      "hook": "Put the same coins on both sides.",
+      "beats": [
+        "The amount",
+        "What each side gives you",
+        "Which lasts longer"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "{t} after 100 years",
+      "hook": "Speed up time on both sides.",
+      "beats": [
+        "Year 1",
+        "Year 50, something breaks",
+        "Year 100"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "{t}: the round nobody expects",
+      "hook": "Say that round 3 is the strange one.",
+      "beats": [
+        "Round 1, fast",
+        "Round 2, faster",
+        "Round 3, the surprise"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "Could you live with only one? {t}",
+      "hook": "One side goes dark.",
+      "beats": [
+        "A day without the first",
+        "A day without the second",
+        "Your pick, and why"
+      ],
+      "uses": []
+    }
+  ],
+  "make": {
+    "look": "Screen split in two, one colour per side, big score in the middle.",
+    "footage": "Simple icons you draw, or your own photos of both things.",
+    "voice": "Quick, like a match announcer. Do not favour a side early.",
+    "sound": "A short tick for each point, a low hit when the lead swaps.",
+    "ending": "Finish with the score back at 0 to 0 and the next pair already sliding in."
+  },
+  "check": [
+    "Both sides are measured the same way, from the same kind of source.",
+    "The winner follows from the facts on screen."
+  ]
+}

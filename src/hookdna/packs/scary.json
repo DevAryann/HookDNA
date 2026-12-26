@@ -1,0 +1,109 @@
+{
+  "name": "Scary stories",
+  "for": "Original fiction for the dark",
+  "niche": "Original scary stories",
+  "topics": [
+    "the last train",
+    "an empty hotel",
+    "the wrong number",
+    "the lift to floor 13",
+    "the house next door"
+  ],
+  "seconds": 55,
+  "tone": "Quiet and tense",
+  "factors": [
+    {
+      "name": "Something is wrong in the first picture",
+      "how": "One small detail that does not fit."
+    },
+    {
+      "name": "One rule that must not be broken",
+      "how": "Say the rule early. Everyone waits for it to break."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "The rule about {t}",
+      "hook": "The rule, in white text on black.",
+      "beats": [
+        "The rule",
+        "A good reason to break it",
+        "What happens next"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "Something is wrong with {t}",
+      "hook": "Everything looks normal except one thing.",
+      "beats": [
+        "The normal picture",
+        "The detail",
+        "It was there from the start"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "{t}, 3:07 at night",
+      "hook": "The clock jumps back a minute.",
+      "beats": [
+        "3:07",
+        "3:07 again",
+        "3:08"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "The last message about {t}",
+      "hook": "A phone lights up in an empty room.",
+      "beats": [
+        "The message",
+        "Who sent it",
+        "When it was sent"
+      ],
+      "uses": []
+    },
+    {
+      "title": "Three knocks and {t}",
+      "hook": "Two knocks. Then silence.",
+      "beats": [
+        "Two knocks",
+        "The wait",
+        "The third, from inside"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "Why nobody talks about {t}",
+      "hook": "Someone starts to tell, and stops.",
+      "beats": [
+        "The warning",
+        "The first who told",
+        "The one watching is next"
+      ],
+      "uses": [
+        1
+      ]
+    }
+  ],
+  "make": {
+    "look": "Dark, one light source, slow push-in. Let the viewer look for the wrong detail.",
+    "footage": "Your own night photos or pictures you made. No real crime scenes or real people.",
+    "voice": "Close to the microphone, slow, almost flat.",
+    "sound": "Low hum, one real sound at a time. Silence before the turn.",
+    "ending": "End one second before the reveal, on the first picture."
+  },
+  "check": [
+    "The caption says it is fiction.",
+    "No real person, place of a tragedy or true crime is used.",
+    "It suits the age your channel is set to."
+  ]
+}

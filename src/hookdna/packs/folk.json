@@ -1,0 +1,112 @@
+{
+  "name": "Folk tales",
+  "for": "Short animated tales, old or newly invented",
+  "niche": "Animated folk tales",
+  "topics": [
+    "a clever fox",
+    "a greedy king",
+    "a talking river",
+    "the lost bell",
+    "two brothers"
+  ],
+  "seconds": 50,
+  "tone": "Warm storyteller",
+  "factors": [
+    {
+      "name": "Trouble in the first sentence",
+      "how": "Skip once upon a time. Start with the problem."
+    },
+    {
+      "name": "One object the whole story follows",
+      "how": "A bell, a key or a coin that appears in every scene."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "The bargain with {t}",
+      "hook": "The deal is already on the table.",
+      "beats": [
+        "The offer",
+        "The hidden condition",
+        "The price"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "What {t} promised, and forgot",
+      "hook": "Start with the promise breaking.",
+      "beats": [
+        "The broken promise",
+        "How it was made",
+        "What it cost"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "{t} and the locked door",
+      "hook": "A knock from the inside.",
+      "beats": [
+        "The knock",
+        "Three tries to open it",
+        "Who was inside"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "One wish for {t}",
+      "hook": "The wish is spoken before we see who hears it.",
+      "beats": [
+        "The wish",
+        "It comes true, wrongly",
+        "The way to undo it"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "The night {t} went missing",
+      "hook": "Everyone is already searching.",
+      "beats": [
+        "The search",
+        "A clue everyone missed",
+        "Found, and changed"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "The secret of {t}",
+      "hook": "A child sees what adults do not.",
+      "beats": [
+        "What the child saw",
+        "Nobody believes it",
+        "The proof"
+      ],
+      "uses": [
+        1
+      ]
+    }
+  ],
+  "make": {
+    "look": "One art style for the whole channel. Few characters, clear shapes, warm light.",
+    "footage": "Draw it, build it in Blender (free), or make pictures with an AI tool that allows commercial use. Keep the same character look.",
+    "voice": "One storyteller. Change speed, not accent.",
+    "sound": "Soft room sounds, a small theme for each character.",
+    "ending": "The last picture is the first one, seen from the other side."
+  },
+  "check": [
+    "The tale is your own words, or old enough to be free to use.",
+    "Sacred stories are told with care and a source.",
+    "Characters are yours, not from a film or a game."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Money explained",
+  "for": "Money ideas shown with coins and simple drawings",
+  "niche": "Money explained simply",
+  "topics": [
+    "a loan",
+    "compound interest",
+    "a credit card",
+    "inflation",
+    "an emergency fund"
+  ],
+  "seconds": 40,
+  "tone": "Plain and calm",
+  "factors": [
+    {
+      "name": "Real coins or notes on screen",
+      "how": "Show the amount as a pile, never only as a number."
+    },
+    {
+      "name": "The surprise is a total",
+      "how": "Hold the total back until the end."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "{t} with coins on a table",
+      "hook": "Coins slide away in the first second.",
+      "beats": [
+        "The starting pile",
+        "What moves each month",
+        "The pile after a year"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "{t} in one picture",
+      "hook": "Draw one line.",
+      "beats": [
+        "The line",
+        "Where it bends",
+        "What the bend means"
+      ],
+      "uses": []
+    },
+    {
+      "title": "What does {t} do in 10 years?",
+      "hook": "Year 1 and year 10 side by side.",
+      "beats": [
+        "Year 1",
+        "Year 5",
+        "Year 10, the total"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "The small print of {t}",
+      "hook": "Zoom into the smallest text on the page.",
+      "beats": [
+        "The big promise",
+        "The small line",
+        "What it means in coins"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "100 coins and {t}",
+      "hook": "A counter starts at 100.",
+      "beats": [
+        "100",
+        "Each step, up or down",
+        "What is left"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "Explain {t} to a child",
+      "hook": "Use sweets in place of money.",
+      "beats": [
+        "3 sweets",
+        "The rule",
+        "Who has the sweets now"
+      ],
+      "uses": []
+    }
+  ],
+  "make": {
+    "look": "A table from above, coins and paper. Two colours: what comes in, what goes out.",
+    "footage": "Film your own hands and coins, or draw them. Do not copy bank logos.",
+    "voice": "Slow and friendly. Say every sum twice, in words and on screen.",
+    "sound": "Real coin sounds.",
+    "ending": "The pile is back at its first size, ready to run again."
+  },
+  "check": [
+    "It explains and does not tell anyone what to buy.",
+    "The example says which rate, year and country it uses.",
+    "It never shows an AI person as a finance expert. YouTube does not let that earn."
+  ]
+}

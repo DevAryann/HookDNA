@@ -1,0 +1,107 @@
+{
+  "name": "Screen tips",
+  "for": "Phone and computer tricks, recorded on screen",
+  "niche": "Phone and computer tips",
+  "topics": [
+    "phone storage",
+    "browser tabs",
+    "screenshots",
+    "passwords",
+    "keyboard shortcuts"
+  ],
+  "seconds": 25,
+  "tone": "Direct and helpful",
+  "factors": [
+    {
+      "name": "The result first",
+      "how": "Show the finished screen, then how to get there."
+    },
+    {
+      "name": "Zoom to the button",
+      "how": "The button fills a third of the screen when it matters."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "Fix {t} in 20 seconds",
+      "hook": "The problem and a running timer.",
+      "beats": [
+        "The problem",
+        "The setting",
+        "Fixed, timer stops"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "The hidden setting for {t}",
+      "hook": "The menu is already open.",
+      "beats": [
+        "Where it hides",
+        "Switch it on",
+        "What changes"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "Stop doing this with {t}",
+      "hook": "The slow way, sped up, with a counter of taps.",
+      "beats": [
+        "The slow way",
+        "The fast way",
+        "Taps saved"
+      ],
+      "uses": []
+    },
+    {
+      "title": "3 taps to better {t}",
+      "hook": "Tap 1 happens in the first second.",
+      "beats": [
+        "Tap 1",
+        "Tap 2",
+        "Tap 3, and the result"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "{t}: beginner to expert",
+      "hook": "Three levels on screen at once.",
+      "beats": [
+        "Beginner",
+        "Faster",
+        "Expert"
+      ],
+      "uses": []
+    },
+    {
+      "title": "What your phone hides about {t}",
+      "hook": "Scroll past the setting, then come back.",
+      "beats": [
+        "The usual screen",
+        "The deep menu",
+        "What it tells you"
+      ],
+      "uses": [
+        1
+      ]
+    }
+  ],
+  "make": {
+    "look": "Clean screen recording, one zoom at a time, big finger dot.",
+    "footage": "Record your own screen with the built-in recorder. OBS Studio is free on a computer.",
+    "voice": "Say the button names exactly as they are written.",
+    "sound": "A soft click on each tap.",
+    "ending": "Back on the first screen, now fixed."
+  },
+  "check": [
+    "The steps were tried on the current version, and the version is named.",
+    "No names, messages, email or keys can be read on screen."
+  ]
+}

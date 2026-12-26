@@ -1,0 +1,109 @@
+{
+  "name": "Guess it",
+  "for": "Fast quizzes people play along with",
+  "niche": "Quick quizzes",
+  "topics": [
+    "flags",
+    "animals",
+    "capital cities",
+    "kitchen tools",
+    "planets"
+  ],
+  "seconds": 25,
+  "tone": "Playful",
+  "factors": [
+    {
+      "name": "The first question is already running",
+      "how": "The timer starts in frame one."
+    },
+    {
+      "name": "Harder every round",
+      "how": "Easy first, so people feel clever and stay."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "Can you guess these {t}?",
+      "hook": "The timer is already at 3.",
+      "beats": [
+        "Easy, 3 seconds",
+        "Medium, 3 seconds",
+        "Hard, then the answer"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "{t}, but zoomed in",
+      "hook": "Start so close that it is only colour.",
+      "beats": [
+        "Very close",
+        "A little further out",
+        "The full picture"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "3 {t}, 3 seconds each",
+      "hook": "Show the first one with no intro.",
+      "beats": [
+        "Number 1",
+        "Number 2",
+        "Number 3, the hard one"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "Which of these {t} does not belong?",
+      "hook": "Four pictures land at once.",
+      "beats": [
+        "Four pictures",
+        "One clue",
+        "The odd one out, and why"
+      ],
+      "uses": []
+    },
+    {
+      "title": "{t}: the last one is really hard",
+      "hook": "Show the hard one for a blink, then start easy.",
+      "beats": [
+        "The blink",
+        "Two easy ones",
+        "The hard one, slowly"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "Only the shadow: {t}",
+      "hook": "A black shape turns slowly.",
+      "beats": [
+        "The shape",
+        "One colour appears",
+        "The answer"
+      ],
+      "uses": [
+        0
+      ]
+    }
+  ],
+  "make": {
+    "look": "One question per screen. A big ring timer. The answer always in the same place.",
+    "footage": "Your own drawings, or free icons and photos whose licence allows it.",
+    "voice": "Short. Leave real silence while people think.",
+    "sound": "A soft tick for the timer, a bright note for the answer.",
+    "ending": "Show the next question for half a second, then loop to number 1."
+  },
+  "check": [
+    "Every answer was checked, also the easy ones.",
+    "The timer is long enough to read the question on a phone."
+  ]
+}

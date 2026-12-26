@@ -1,0 +1,107 @@
+{
+  "name": "History stories",
+  "for": "True stories told with maps, documents and old pictures",
+  "niche": "History stories",
+  "topics": [
+    "lost cities",
+    "old maps",
+    "forgotten inventions",
+    "famous bridges",
+    "ancient roads"
+  ],
+  "seconds": 45,
+  "tone": "Dramatic but accurate",
+  "factors": [
+    {
+      "name": "Open on the turning point",
+      "how": "Start at the moment everything changed, then go back."
+    },
+    {
+      "name": "A date on screen all the time",
+      "how": "People stay when they can see time moving."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "The day everything changed for {t}",
+      "hook": "Freeze the last normal moment.",
+      "beats": [
+        "The last normal moment",
+        "What went wrong or right",
+        "What was left"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "{t}: then and now",
+      "hook": "Split the screen down the middle.",
+      "beats": [
+        "Then",
+        "What changed between",
+        "Now, same angle"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "The mistake that shaped {t}",
+      "hook": "Show the result before the mistake.",
+      "beats": [
+        "The result",
+        "One wrong decision",
+        "How far it spread"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "What nobody wrote down about {t}",
+      "hook": "An empty page, then one line appears.",
+      "beats": [
+        "What we know",
+        "The gap in the story",
+        "The best guess, called a guess"
+      ],
+      "uses": []
+    },
+    {
+      "title": "{t} in 5 dates",
+      "hook": "The first date slams in with no intro.",
+      "beats": [
+        "Dates 1 and 2",
+        "Date 3, the turn",
+        "Dates 4 and 5"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "Who paid the price for {t}?",
+      "hook": "Start with one person's day.",
+      "beats": [
+        "One ordinary person",
+        "What it cost them",
+        "What we still use today"
+      ],
+      "uses": []
+    }
+  ],
+  "make": {
+    "look": "Paper, ink and old photos with slow camera moves. One accent colour for the route or the clue.",
+    "footage": "Wikimedia Commons and national archives. Check the licence of each picture and credit it.",
+    "voice": "Low and steady. Pause before the turning point.",
+    "sound": "Room tone, paper, one drum. No music with someone else's copyright.",
+    "ending": "Return to the first picture, which now means something else."
+  },
+  "check": [
+    "Two good sources agree on every date and number.",
+    "No invented quotes. Real words only, with who said them.",
+    "Pictures made by AI are not shown as real photos."
+  ]
+}

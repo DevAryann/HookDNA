@@ -1,0 +1,108 @@
+{
+  "name": "How things work",
+  "for": "Everyday objects opened up and explained",
+  "niche": "How everyday things work",
+  "topics": [
+    "zips",
+    "locks",
+    "batteries",
+    "bridges",
+    "old clocks"
+  ],
+  "seconds": 35,
+  "tone": "Clear and curious",
+  "factors": [
+    {
+      "name": "Show it working before explaining it",
+      "how": "Movement first, words second."
+    },
+    {
+      "name": "One part lights up at a time",
+      "how": "Everything else goes grey while you explain it."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "What happens inside {t}?",
+      "hook": "Cut it open in the first second.",
+      "beats": [
+        "The outside everyone knows",
+        "The part that does the work",
+        "See it all move together"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "The one part that makes {t} work",
+      "hook": "Remove the part and let it fail.",
+      "beats": [
+        "It works",
+        "One part goes, it fails",
+        "Why that part matters"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "{t} in slow motion",
+      "hook": "Start at full speed, then almost stop.",
+      "beats": [
+        "Too fast to see",
+        "Slowed down, step by step",
+        "Full speed again, now you get it"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "How did people manage without {t}?",
+      "hook": "Show the old way going wrong.",
+      "beats": [
+        "The old way",
+        "The first clever fix",
+        "What we use now"
+      ],
+      "uses": []
+    },
+    {
+      "title": "Why do {t} fail?",
+      "hook": "Begin at the exact moment it breaks.",
+      "beats": [
+        "The break",
+        "The weak point",
+        "How makers fix it"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "Draw {t} in 5 lines",
+      "hook": "The pen is already moving.",
+      "beats": [
+        "First two lines",
+        "The line that explains it",
+        "The finished drawing moves"
+      ],
+      "uses": [
+        1
+      ]
+    }
+  ],
+  "make": {
+    "look": "One object, large, on a plain ground. Cut-away drawings with one bright part.",
+    "footage": "Draw it, build it in Blender (free), or film your own object.",
+    "voice": "Friendly, one idea per sentence, no jargon without a picture.",
+    "sound": "Real clicks and snaps from the object, recorded on a phone.",
+    "ending": "End on the object working again, as in the first frame."
+  },
+  "check": [
+    "The explanation was checked against a maker's page or a textbook.",
+    "Nothing shown is dangerous to copy at home."
+  ]
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hookdna"
+version = "0.3.0"
+description = "Find out why videos in your niche take off, and turn it into rules you control."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+hookdna = "hookdna.app:main"
+
+[tool.setuptools.package-data]
+hookdna = ["web/*", "packs/*"]

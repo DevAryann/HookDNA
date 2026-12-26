@@ -1,0 +1,119 @@
+{
+  "name": "Maps and sizes",
+  "for": "Countries, distances and sizes, shown on a moving map",
+  "niche": "Geography on maps",
+  "topics": [
+    "Greenland",
+    "Africa",
+    "the Sahara",
+    "Brazil",
+    "Japan"
+  ],
+  "seconds": 30,
+  "tone": "Curious and exact",
+  "factors": [
+    {
+      "name": "The map moves in the first second",
+      "how": "Start with a shape already sliding, never with a still map."
+    },
+    {
+      "name": "A place people know, for scale",
+      "how": "Lay the subject over somewhere the viewer has been."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "How big is {t} really?",
+      "hook": "Lift the shape off the map and slide it away.",
+      "beats": [
+        "Pick it up from the map",
+        "Drop it on a place people know",
+        "Show what is left over"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "What fits inside {t}?",
+      "hook": "Drop the first country in before any words.",
+      "beats": [
+        "One country drops in",
+        "More follow, with a counter",
+        "The last one that fits"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "Crossing {t} in 30 seconds",
+      "hook": "A dot starts moving before any words.",
+      "beats": [
+        "Start point and distance",
+        "What it passes on the way",
+        "Arrival, with the total"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "The emptiest part of {t}",
+      "hook": "Zoom in until nothing is left on screen.",
+      "beats": [
+        "Where people live",
+        "Where nobody does",
+        "The reason"
+      ],
+      "uses": []
+    },
+    {
+      "title": "Is {t} the size you think?",
+      "hook": "Show the usual flat map, then let the shape shrink or grow.",
+      "beats": [
+        "The flat map",
+        "The true size",
+        "Why flat maps stretch"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "Who lives around {t}?",
+      "hook": "Lights come on, one place at a time.",
+      "beats": [
+        "The busiest side",
+        "The quiet side",
+        "The number that surprises"
+      ],
+      "uses": []
+    },
+    {
+      "title": "One straight line across {t}",
+      "hook": "Draw the line first, then explain it.",
+      "beats": [
+        "Where the line starts",
+        "The strangest place on it",
+        "Where it ends"
+      ],
+      "uses": [
+        0
+      ]
+    }
+  ],
+  "make": {
+    "look": "One map fills the screen. One bright colour for the subject, everything else dark. Big numbers.",
+    "footage": "Natural Earth has free map shapes in the public domain. NASA has free pictures of Earth.",
+    "voice": "Calm and short. Say the number while it lands on screen.",
+    "sound": "A soft move sound for each slide, one low hit on the biggest number.",
+    "ending": "Pull back to the exact map you started with, so it loops."
+  },
+  "check": [
+    "The size, distance or number has a source, and the source is on screen.",
+    "Borders are drawn the way your main audience's law expects. Some are disputed."
+  ]
+}

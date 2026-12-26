@@ -1,0 +1,108 @@
+{
+  "name": "Hands-only recipes",
+  "for": "Food from above, no face needed",
+  "niche": "Quick recipes, hands only",
+  "topics": [
+    "garlic bread",
+    "fried rice",
+    "pancakes",
+    "tomato soup",
+    "potato snacks"
+  ],
+  "seconds": 35,
+  "tone": "Cosy and quick",
+  "factors": [
+    {
+      "name": "The best bite first",
+      "how": "Open with the break, pour or crunch."
+    },
+    {
+      "name": "No cut longer than two seconds",
+      "how": "Every step moves."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "{t} with 5 ingredients",
+      "hook": "The finished dish breaks open.",
+      "beats": [
+        "The bite",
+        "5 things on the table",
+        "Cook, fast",
+        "The bite again"
+      ],
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "The mistake that ruins {t}",
+      "hook": "Show the bad one next to the good one.",
+      "beats": [
+        "Bad and good",
+        "The wrong step",
+        "The right step"
+      ],
+      "uses": []
+    },
+    {
+      "title": "{t} in one pan",
+      "hook": "Everything drops in at once.",
+      "beats": [
+        "In it goes",
+        "The change",
+        "Out of the pan"
+      ],
+      "uses": [
+        1
+      ]
+    },
+    {
+      "title": "{t}: cheap or fancy?",
+      "hook": "Two plates, same dish.",
+      "beats": [
+        "The cheap plate",
+        "The fancy plate",
+        "The better one"
+      ],
+      "uses": []
+    },
+    {
+      "title": "Crispy or soft {t}?",
+      "hook": "The sound of the first bite.",
+      "beats": [
+        "The sound",
+        "What makes it crisp",
+        "Both, side by side"
+      ],
+      "uses": [
+        0
+      ]
+    },
+    {
+      "title": "{t} from leftovers",
+      "hook": "An almost empty fridge.",
+      "beats": [
+        "What is left",
+        "The trick",
+        "Dinner"
+      ],
+      "uses": [
+        1
+      ]
+    }
+  ],
+  "make": {
+    "look": "Camera straight above, window light, one board or table that people recognise.",
+    "footage": "Film it yourself. A phone on a stack of books above the table is enough.",
+    "voice": "Optional. Text on screen with the amounts works as well.",
+    "sound": "The real cooking sounds, a little louder than life.",
+    "ending": "The last bite cuts straight into the first."
+  },
+  "check": [
+    "You cooked it and the amounts are right.",
+    "Common allergens are named in the caption.",
+    "Meat, eggs and rice are handled safely."
+  ]
+}
