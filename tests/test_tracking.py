@@ -6,6 +6,7 @@ import subprocess
 import unittest
 import zipfile
 from datetime import date, timedelta
+from unittest import mock
 
 from base import ROOT, Fresh
 from hookdna import store, tracking
@@ -67,6 +68,18 @@ class Exports(Fresh):
         with self.assertRaisesRegex(ValueError, "no Views column"):
             self.add(raw)
         self.assertEqual(self.post("youtube"), [])
+
+    def test_missing_post_id_column_has_a_clear_error(self):
+        raw = "Account username,Views\nshop,1200\n"
+        with self.assertRaisesRegex(ValueError, "no video or post ID column"):
+            self.add(raw)
+        self.assertEqual(self.post("instagram"), [])
+
+    def test_zip_csv_size_limit_is_cumulative(self):
+        raw = zipped(first="123456", second="abcdef")
+        with mock.patch.object(tracking, "MAX_CSV", 10):
+            with self.assertRaisesRegex(ValueError, "CSV files in that zip are too large"):
+                tracking.csv_texts(raw)
 
     def test_typed_followers(self):
         with store.db() as con:

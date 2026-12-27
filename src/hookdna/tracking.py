@@ -51,10 +51,14 @@ def csv_texts(raw: bytes) -> list[str]:
     if not raw.startswith(b"PK"):
         return [raw.decode("utf-8-sig")]
     out = []
+    total = 0
     try:
         with zipfile.ZipFile(io.BytesIO(raw)) as z:
             for info in z.infolist():
                 if info.filename.lower().endswith(".csv"):
+                    total += info.file_size
+                    if total > MAX_CSV:
+                        raise ValueError("The CSV files in that zip are too large.")
                     with z.open(info) as f:
                         data = f.read(MAX_CSV + 1)
                     if len(data) > MAX_CSV:
@@ -94,6 +98,8 @@ def add_export(con, raw: bytes) -> dict:
                 at = {c: next((head.index(n) for n in names if n in head), None) for c, names in COLUMNS.items()}
                 if at["views"] is None:
                     raise ValueError("The file has no Views column.")
+                if at["id"] is None:
+                    raise ValueError("The file has no video or post ID column.")
                 for r in lines:
                     if len(r) != len(head) or not r[at["id"]].strip():
                         continue
