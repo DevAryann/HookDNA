@@ -180,6 +180,10 @@ A pack brings topics, idea shapes, hooks and a filming guide. None needs a face.
 
 Yours missing? A pack is [one small text file, no code](CONTRIBUTING.md). New to faceless channels? Read the [short guide](docs/FACELESS_GUIDE.md): what may earn money, when to label AI, and free picture sources.
 
+## The method
+
+How do you pick an idea before you have numbers of your own? The [research method](docs/RESEARCH_METHOD.md) has the weekly loop, rules for following or skipping a trend, a score with six factors, a version log, and its limits. It works by hand, without HookDNA too. The score is a checklist, not a forecast.
+
 ## What it will not do
 
 - **Promise views.** It finds patterns. Nothing can make a video take off for certain.
