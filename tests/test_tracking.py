@@ -62,6 +62,12 @@ class Exports(Fresh):
             with self.assertRaises(ValueError):
                 self.add(raw)
 
+    def test_impressions_are_not_imported_as_views(self):
+        raw = "Content,Video title,Impressions\nabc,Example,1200\n"
+        with self.assertRaisesRegex(ValueError, "no Views column"):
+            self.add(raw)
+        self.assertEqual(self.post("youtube"), [])
+
     def test_typed_followers(self):
         with store.db() as con:
             for back, n in ((14, 100), (0, 240)):

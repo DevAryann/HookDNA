@@ -14,7 +14,8 @@ DAYS = 57  # today and the 8 weeks before it
 COLUMNS = {
     "id": ("content", "post id", "video link"), "title": ("video title", "title", "description"),
     "published": ("video publish time", "publish time", "post time"), "seconds": ("duration", "duration (sec)"),
-    "views": ("views", "total views", "plays", "impressions"), "likes": ("likes", "total likes", "reactions"),
+    # Impressions and views are different metrics; never substitute one for the other.
+    "views": ("views", "total views", "plays"), "likes": ("likes", "total likes", "reactions"),
     "comments": ("comments", "total comments"), "shares": ("shares", "total shares"),
     "watched": ("average percentage viewed (%)",), "url": ("permalink", "video link"),
 }
